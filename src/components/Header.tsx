@@ -41,7 +41,7 @@ export default function Header() {
     <header className={`header ${scrolled ? "is-scrolled" : ""} ${open ? "is-open" : ""}`}>
       <div className="container header__inner">
         <Link href="/" className="brand" aria-label={`${church.name}, home`} onClick={() => setOpen(false)}>
-          <Image src="/img/logo-160.png" alt="" width={52} height={52} priority className="brand__logo" />
+          <Image src="/img/logo-160.png" alt="" width={68} height={68} priority className="brand__logo" />
           <span className="brand__text">
             <span className="brand__name">Christ Prevailing Faith</span>
             <span className="brand__aka">Rulers Int&apos;l Chapel</span>
