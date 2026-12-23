@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer__grid">
         <div className="footer__brand">
-          <Image src="/img/logo-512.png" alt="" width={72} height={72} />
+          <Image src="/img/logo-160.png" alt="" width={72} height={72} />
           <div>
             <p className="footer__name">{church.name}</p>
             <p className="footer__aka">A.K.A {church.aka}</p>

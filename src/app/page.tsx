@@ -80,7 +80,7 @@ export default function Home() {
               />
             </div>
             <div className="welcome__seal">
-              <Image src="/img/logo-512.png" alt="Christ Prevailing Faith Church emblem" width={132} height={132} />
+              <Image src="/img/logo-280.png" alt="Christ Prevailing Faith Church emblem" width={132} height={132} />
             </div>
           </div>
 
