@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import PageHero from "@/components/PageHero";
 import PrayerForm from "@/components/PrayerForm";
+import { church } from "@/lib/church";
 
 export const metadata: Metadata = {
   title: "Prayer & Testimonies",
@@ -35,7 +36,7 @@ export default function PrayerPage() {
       <section id="testimony" className="section prayer">
         <div className="container prayer__grid">
           <div className="prayer__media" data-reveal>
-            <Image src="/img/man-praying.jpg" alt="A young man with eyes closed in prayer" fill sizes="(max-width: 900px) 90vw, 42vw" />
+            <Image src="/img/apostle-edwards.jpg" alt={`Portrait of ${church.apostle}`} fill sizes="(max-width: 900px) 90vw, 42vw" />
             <div className="prayer__quote">
               <p>“The effectual fervent prayer of a righteous man availeth much.”</p>
               <span>James 5:16</span>

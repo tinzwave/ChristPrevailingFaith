@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import Statements from "@/components/Statements";
+import ApostleNote from "@/components/ApostleNote";
 import PartnerCta from "@/components/PartnerCta";
 import { Arrow, BookIcon, CupIcon, FlameIcon, GlobeIcon, HeartIcon, UsersIcon } from "@/components/Icons";
 import { church } from "@/lib/church";
@@ -158,6 +159,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <ApostleNote />
 
       <PartnerCta />
     </>

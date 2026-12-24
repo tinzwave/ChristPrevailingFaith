@@ -73,7 +73,7 @@ export default function GivePage() {
       <section className="section">
         <div className="container give-card" data-reveal>
           <div className="give-card__img">
-            <Image src="/img/man-worship-white.jpg" alt="A man worshipping with uplifted hands" fill sizes="(max-width: 900px) 90vw, 40vw" />
+            <Image src="/img/apostle-edwards.jpg" alt={`Portrait of ${church.apostle}`} fill sizes="(max-width: 900px) 90vw, 40vw" />
           </div>
           <div className="give-card__body">
             <p className="eyebrow eyebrow--gold">How to give</p>

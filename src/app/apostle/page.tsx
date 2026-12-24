@@ -36,7 +36,7 @@ export default function ApostlePage() {
         <div className="container apostle__grid">
           <div className="apostle__portrait" data-reveal>
             <div className="arch">
-              <Image src="/img/apostle-portrait.jpg" alt={`Portrait of ${church.apostle}`} fill sizes="(max-width: 900px) 80vw, 34vw" />
+              <Image src="/img/apostle-edwards.jpg" alt={`Portrait of ${church.apostle}`} fill sizes="(max-width: 900px) 80vw, 34vw" />
             </div>
             <div className="apostle__badge">
               <span>{church.apostleShort}</span>

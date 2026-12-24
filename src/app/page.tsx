@@ -35,11 +35,9 @@ export default function Home() {
         />
         <div className="hero__shade" />
         <div className="container hero__content">
-          <p className="eyebrow eyebrow--light hero__eyebrow">
-            <Crown /> {church.motto} · Warri, Delta State
-          </p>
           <h1 id="hero-title" className="hero__title">
-            Transforming <em>royal</em> destinies.
+            Transforming <br />
+            <em>royal</em> destinies.
           </h1>
           <p className="hero__lead">
             Ruling nations to the eternal life of heaven, through the word of faith, the work of Christ and the
@@ -159,7 +157,7 @@ export default function Home() {
           <div className="apostle__portrait" data-reveal>
             <div className="arch">
               <Image
-                src="/img/apostle-portrait.jpg"
+                src="/img/apostle-edwards.jpg"
                 alt={`Portrait of ${church.apostle}`}
                 fill
                 sizes="(max-width: 900px) 80vw, 34vw"
@@ -261,7 +259,7 @@ export default function Home() {
       <section className="section prayer">
         <div className="container prayer-strip" data-reveal>
           <div className="prayer-strip__img">
-            <Image src="/img/man-praying.jpg" alt="A young man with eyes closed in prayer" fill sizes="(max-width: 900px) 90vw, 30vw" />
+            <Image src="/img/apostle-edwards.jpg" alt={`Portrait of ${church.apostle}`} fill sizes="(max-width: 900px) 90vw, 30vw" />
           </div>
           <div>
             <p className="eyebrow eyebrow--gold">We are standing with you</p>

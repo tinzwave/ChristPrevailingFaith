@@ -11,9 +11,9 @@ export const church = {
     state: "Delta State",
     country: "Nigeria",
   },
-  phoneDisplay: "0810 941 3371",
-  phoneIntl: "+2348109413371",
-  whatsapp: "2348109413371",
+  phoneDisplay: "0806 766 0111",
+  phoneIntl: "+2348067660111",
+  whatsapp: "2348067660111",
   mapQuery: "20 Willie Street, off Deco Road, Warri, Delta State, Nigeria",
 };
 

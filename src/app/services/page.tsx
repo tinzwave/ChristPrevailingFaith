@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import ApostleNote from "@/components/ApostleNote";
 import PageHero from "@/components/PageHero";
 import ServiceCards from "@/components/ServiceCards";
 import NextService from "@/components/NextService";
@@ -105,6 +106,8 @@ export default function ServicesPage() {
           </ol>
         </div>
       </section>
+
+      <ApostleNote />
 
       <section className="section services">
         <div className="container faq-wrap">

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
+import ApostleNote from "@/components/ApostleNote";
 import VisitSection from "@/components/VisitSection";
 import { PhoneIcon, WhatsAppIcon, PinIcon, Arrow } from "@/components/Icons";
 import { church, mapsLink, whatsappLink } from "@/lib/church";
@@ -7,7 +8,7 @@ import { church, mapsLink, whatsappLink } from "@/lib/church";
 export const metadata: Metadata = {
   title: "Contact & Directions",
   description:
-    "Visit Christ Prevailing Faith Church at No. 20 Willie Street, off Deco Road, Warri, Delta State. Call or WhatsApp 0810 941 3371.",
+    "Visit Christ Prevailing Faith Church at No. 20 Willie Street, off Deco Road, Warri, Delta State. Call or WhatsApp 0806 766 0111.",
 };
 
 export default function ContactPage() {
@@ -64,6 +65,8 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+
+      <ApostleNote />
 
       <VisitSection heading={false} />
     </>

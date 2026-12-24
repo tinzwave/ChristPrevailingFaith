@@ -25,7 +25,7 @@ npm run build && npm start
 
 ## Notes
 
-- The prayer request form sends the message to the Apostle's WhatsApp (0810 941 3371). Nothing is stored on a server.
+- The prayer request form sends the message to the Apostle's WhatsApp (0806 766 0111). Nothing is stored on a server.
 - The countdown always runs on Warri time (WAT, UTC+1), whatever the visitor's timezone.
 - Stock photos and videos are from Pexels (free licence). The logo, Apostle portrait and logo animation came from the church.
 - **To-do with the church:** get a high-resolution photo of the Apostle (the current one is cropped from a flyer), giving/bank details for the partner section, social media links, and the domain name.
